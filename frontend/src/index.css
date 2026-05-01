@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* Welcome to the dark side. */
+@theme {
+  --color-brand-snark: #ff0055;
+  --color-bg-void: #0f172a;
+  --color-panel: #1e293b;
+  --font-display: "Space Grotesk", sans-serif;
+}
+
+body {
+  @apply bg-bg-void text-slate-100 antialiased;
+}
